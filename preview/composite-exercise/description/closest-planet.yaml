@@ -1,0 +1,40 @@
+version: 1
+type: multiple-choice
+id: closest-planet
+prompt:
+  en: Which planet is closest to the Sun?
+  nl: Welke planeet staat het dichtst bij de zon?
+selection: single
+options:
+  - id: mercury
+    text:
+      en: Mercury
+      nl: Mercurius
+  - id: venus
+    text:
+      en: Venus
+      nl: Venus
+  - id: earth
+    text:
+      en: Earth
+      nl: Aarde
+  - id: mars
+    text:
+      en: Mars
+      nl: Mars
+grading:
+  correct:
+    - mercury
+  feedback:
+    mercury:
+      en: Mercury is the closest planet to the Sun, at about 58 million kilometres.
+      nl: Mercurius is de dichtstbijzijnde planeet bij de zon, op ongeveer 58 miljoen kilometer.
+    venus:
+      en: Venus is the second planet from the Sun, and the hottest one.
+      nl: Venus is de tweede planeet vanaf de zon, en de warmste.
+    earth:
+      en: Earth is the third planet from the Sun.
+      nl: De aarde is de derde planeet vanaf de zon.
+    mars:
+      en: Mars is the fourth planet from the Sun.
+      nl: Mars is de vierde planeet vanaf de zon.

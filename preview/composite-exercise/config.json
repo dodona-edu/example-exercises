@@ -1,0 +1,10 @@
+{
+  "type": "composite_exercise",
+  "description": {
+    "names": {
+      "en": "Preview: composite exercise",
+      "nl": "Preview: samengestelde oefening"
+    }
+  },
+  "labels": ["composite"]
+}
