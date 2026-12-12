@@ -1,0 +1,6 @@
+version: 1
+type: open-question
+id: favorite-planet
+prompt:
+  en: Which planet would you most like to visit, and why?
+  nl: Welke planeet zou je het liefst bezoeken, en waarom?

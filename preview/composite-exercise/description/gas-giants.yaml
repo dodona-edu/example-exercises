@@ -1,0 +1,41 @@
+version: 1
+type: multiple-choice
+id: gas-giants
+prompt:
+  en: Which of these planets are gas giants?
+  nl: Welke van deze planeten zijn gasreuzen?
+selection: multiple
+options:
+  - id: jupiter
+    text:
+      en: Jupiter
+      nl: Jupiter
+  - id: saturn
+    text:
+      en: Saturn
+      nl: Saturnus
+  - id: mars
+    text:
+      en: Mars
+      nl: Mars
+  - id: venus
+    text:
+      en: Venus
+      nl: Venus
+grading:
+  correct:
+    - jupiter
+    - saturn
+  feedback:
+    jupiter:
+      en: Jupiter is the largest planet in the solar system and has no solid surface.
+      nl: Jupiter is de grootste planeet van het zonnestelsel en heeft geen vast oppervlak.
+    saturn:
+      en: Saturn is mostly hydrogen and helium, just like Jupiter.
+      nl: Saturnus bestaat vooral uit waterstof en helium, net als Jupiter.
+    mars:
+      en: Mars is a rocky planet with a solid surface.
+      nl: Mars is een rotsplaneet met een vast oppervlak.
+    venus:
+      en: Venus is a rocky planet with a solid surface, hidden under thick clouds.
+      nl: Venus is een rotsplaneet met een vast oppervlak, verborgen onder dikke wolken.
