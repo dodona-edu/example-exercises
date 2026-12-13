@@ -1,0 +1,9 @@
+version: 1
+type: flashcard
+id: derivative-x-squared
+front:
+  en: "What is the derivative of $$x^2$$?"
+  nl: "Wat is de afgeleide van $$x^2$$?"
+back:
+  en: "$$2x$$"
+  nl: "$$2x$$"

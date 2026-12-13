@@ -1,0 +1,5 @@
+version: 1
+type: flashcard
+id: power-of-ten
+front: "$$10^2$$"
+back: "$$100$$"
