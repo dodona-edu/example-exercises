@@ -1,0 +1,9 @@
+version: 1
+type: flashcard
+id: capital-belgium
+front:
+  en: What is the capital of Belgium?
+  nl: Wat is de hoofdstad van België?
+back:
+  en: Brussels
+  nl: Brussel

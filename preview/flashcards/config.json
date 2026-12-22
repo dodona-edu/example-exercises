@@ -1,0 +1,10 @@
+{
+  "type": "content",
+  "description": {
+    "names": {
+      "en": "Preview: flashcards",
+      "nl": "Preview: flashcards"
+    }
+  },
+  "labels": ["flashcards"]
+}
